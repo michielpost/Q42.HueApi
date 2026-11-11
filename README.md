@@ -7,7 +7,7 @@ Over **400k downloads** on NuGet (Q42.Hue + HueApi)
 
 This library covers all the Philips hue API calls! You can set the state of your lights, update the Bridge configuration, create groups, schedules etc.
 
-This library targets `.net 8`, `.net 9` and `.net 10`!  
+This library targets `.net 11` and `.net 10`!  
 Download directly from NuGet:
 - Clip API v2: [HueApi on NuGet](https://nuget.org/packages/HueApi) (works with Hue Bridge Pro!)
 
