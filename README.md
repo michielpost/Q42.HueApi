@@ -120,7 +120,7 @@ For remote usage with the new CLIP v2 API, use the `new RemoteHueApi("KEY", "tok
 
 ### Color Conversion
 The Philips Hue lights work with Brightness, Saturation, Hue and X, Y properties. More info can be found in the Philips Hue Developer documentation: http://www.developers.meethue.com/documentation/core-concepts#color_gets_more_complicated
-It's not trivial to convert the light colors to a color system developers like to work with, like RGB or HEX. HueApi has 2 different color converters out of the box. They are in a seperate package and it's easy to create your own color converter.
+It's not trivial to convert the light colors to a color system developers like to work with, like RGB or HEX. HueApi has 2 different color converters out of the box. They are in a separate package and it's easy to create your own color converter.
 
 The `HueApi.ColorConverters` NuGet package contains:
  - *Original*:  The original converter based on a large XY array.
